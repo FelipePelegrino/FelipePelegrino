@@ -1,11 +1,7 @@
 ## 👋 Olá, eu me chamo Felipe Pelegrino
 
 - 📱 Desenvolvedor Android
-- ⚙️ Foco em otimização e arquitetura 
-- 👀 Curioso por natureza
-- 🏃‍♂️ Corrida
-- 💪 Calistenia
-- 😄 Ele/Dele
+- ⚙️ Foco em otimização e arquitetura
 
 ### 🧰 Principais Ferramentas
 <div style="display: inline_block"><br>
@@ -17,10 +13,7 @@
 </div>
 
 ### Projetos pessoais
-- [App - MyGames (Listagem de jogos IGDB) (Em Desenvolvimento)](https://github.com/FelipePelegrino/MyGames)
-- [App - PomodoroTimer](https://github.com/FelipePelegrino/PomodoroTimer)
-- [App - Moplim Lista de Filmes](https://github.com/FelipePelegrino/Moplin)
-- [App - Gerenciar hidratação](https://github.com/FelipePelegrino/CronoAgua)
+
 
 ### Contatos
 <div> 
@@ -29,11 +22,4 @@
 </div>
 
 ### 📝 Stats
-
-<div>
-  <a href="https://github.com/FelipePelegrino">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=FelipePelegrino&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FelipePelegrino&layout=compact&langs_count=8&theme=dark"/>
-</div>
-
 
